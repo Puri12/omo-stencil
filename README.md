@@ -5,7 +5,7 @@
 ## 설치
 
 ```sh
-omo install git:git@github.com:Puri12/omo-stencil
+omo install git:github.com/Puri12/omo-stencil
 ```
 
 새 omo 세션부터 적용됩니다. 제거할 때는 `install`을 `remove`로 바꾸세요.
