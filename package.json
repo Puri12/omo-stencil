@@ -1,0 +1,39 @@
+{
+  "name": "omo-stencil",
+  "version": "0.1.0",
+  "description": "omp pass (Stencil) sign-in and Spotlight output shaping for omo",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "bun test test",
+    "typecheck": "tsc --noEmit",
+    "test:live": "bun test/live.ts"
+  },
+  "peerDependencies": {
+    "@code-yeongyu/senpi": "*",
+    "@earendil-works/pi-ai": "*"
+  },
+  "peerDependenciesMeta": {
+    "@code-yeongyu/senpi": {
+      "optional": true
+    },
+    "@earendil-works/pi-ai": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@code-yeongyu/senpi": "2026.12.30-9",
+    "@earendil-works/pi-ai": "npm:@code-yeongyu/senpi-ai@2026.12.30-9",
+    "@types/bun": "1.4.2",
+    "typescript": "6.0.3"
+  }
+}
